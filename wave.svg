@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1536 700" preserveAspectRatio="none">
+<defs>
+<linearGradient id="sky" x2="0" y2="1">
+<stop stop-color="#2314a5"/><stop offset=".19" stop-color="#4628c9"/><stop offset=".48" stop-color="#826dd2"/><stop offset=".65" stop-color="#0737a3"/><stop offset=".8" stop-color="#01186f"/><stop offset="1" stop-color="#5977dd"/>
+</linearGradient>
+<linearGradient id="sea" x1=".36" y1="0" x2=".51" y2="1">
+<stop stop-color="#6558cc"/><stop offset=".19" stop-color="#1539bf"/><stop offset=".36" stop-color="#001469"/><stop offset=".44" stop-color="#000532"/><stop offset=".58" stop-color="#064ab6"/><stop offset=".85" stop-color="#001887"/><stop offset="1" stop-color="#00094b"/>
+</linearGradient>
+<linearGradient id="shine" x2="0" y2="1"><stop stop-color="#dce6ff"/><stop offset="1" stop-color="#173e90"/></linearGradient>
+<filter id="fog" x="-50%" y="-60%" width="200%" height="220%"><feGaussianBlur stdDeviation="32"/></filter>
+<filter id="soft" x="-50%" y="-60%" width="200%" height="220%"><feGaussianBlur stdDeviation="9"/></filter>
+<path id="fold" d="M-20 707C350 603 659 161 973 -30H1600V740H-20Z"/>
+<clipPath id="cut"><use href="#fold"/></clipPath>
+</defs>
+<path fill="url(#sky)" d="M0 0h1536v700H0z"/>
+<g filter="url(#fog)">
+<path fill="#123fa9" d="M-50 358Q72 187 287 353T790 70L400 455H-50Z"/>
+<path fill="#001354" d="M-40 460Q469 456 624 272Q374 525 -40 511Z"/>
+</g>
+<path filter="url(#soft)" fill="#7793ff" d="M-10 594Q200 605 453 440Q250 610 -10 603Z"/>
+<use href="#fold" fill="url(#sea)" stroke="#abbeff" stroke-width="4"/>
+<g clip-path="url(#cut)">
+<g filter="url(#fog)">
+<path fill="#07103b" d="M0 715L944 -35 525 400 1570 120V212Q899 216 0 715"/>
+<path fill="#92aafa" d="M471 379L965 -44 1099 -39Z"/>
+<path fill="#557bc0" d="M701 507Q850 446 838 298Q1024 178 1423 242Z"/>
+<path fill="#00165e" d="M367 482Q779 479 869 253L718 474Z"/>
+<path fill="url(#shine)" d="M-80 700L296 542 610 800H-80Z"/>
+<path fill="#001036" d="M321 770L290 558 435 779Z"/>
+</g>
+<g filter="url(#soft)">
+<path fill="#000734" d="M169 630Q628 316 892 254Q1204 138 1589 218Q1347 179 1070 245Q759 264 169 630"/>
+<path fill="#97abff" opacity=".55" d="M574 332Q1018 50 1140 -36L1224 -43Z M830 220Q1128 24 1340 -40Z M962 191L1310 18 1120 96Z"/>
+<path fill="url(#shine)" d="M1152 753Q1315 492 1580 264V760Z"/>
+</g>
+<path filter="url(#fog)" fill="#324a95" opacity=".62" d="M1179 767L1592 348V803Z"/>
+</g></svg>

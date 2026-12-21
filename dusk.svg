@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1920 960" preserveAspectRatio="xMidYMid slice">
+<defs>
+ <linearGradient id="sky" x2="0" y2="1">
+  <stop stop-color="#41335f"/><stop offset=".25" stop-color="#926f9a"/><stop offset=".46" stop-color="#dc9897"/><stop offset=".57" stop-color="#ffbf94"/><stop offset=".8" stop-color="#885f84"/><stop offset="1" stop-color="#393054"/>
+ </linearGradient>
+ <radialGradient id="halo"><stop stop-color="#ffdbb3" stop-opacity=".72"/><stop offset="1" stop-color="#ffbb8c" stop-opacity="0"/></radialGradient>
+ <linearGradient id="water" x2="0" y2="1"><stop stop-color="#e49c97"/><stop offset="1" stop-color="#504368"/></linearGradient>
+ <path id="pine" d="M0 0l-8 28 4-1-10 24 7-2-12 25 15-3v12h8V71l15 3L7 49l7 2L4 27l4 1Z"/>
+ <g id="grove"><use href="#pine" y="33"/><use href="#pine" x="19" y="8"/><use href="#pine" x="37" y="25"/><use href="#pine" x="60"/><use href="#pine" x="81" y="20"/><use href="#pine" x="99" y="34"/></g>
+</defs>
+<path fill="url(#sky)" d="M0 0h1920v960H0z"/>
+<circle cx="1095" cy="411" r="540" fill="url(#halo)"/>
+<circle cx="1095" cy="411" r="81" fill="#ffe1b6"/>
+<g fill="#ffe6db"><circle cx="988" cy="83" r="1.6"/><circle cx="1175" cy="151" r="1"/><circle cx="716" cy="141" r="1.7"/><circle cx="1478" cy="65" r="1"/><circle cx="521" cy="98" r="1.5"/><circle cx="1108" cy="48" r="1"/></g>
+<path fill="#ffdfcd" opacity=".26" d="M250 246l362-16 164 12zM835 388l193-6 64 6zM1172 264l259-25 319 16zM1029 448l267-14 129 10z"/>
+<path fill="#a3728a" d="M0 304l243 134 108-57 168 68 71-17 171 80 78-30 150 54 161-61 90 15 237-125 88 22 174-123 151 77 30 299H0Z"/>
+<path fill="#735779" d="M0 356l168 32 210 133 133-39 177 69 170 17 105 52 201-19 173-101 103 16 208-98 112 14 160-81v315H0Z"/>
+<path fill="url(#water)" d="M0 616h1920v344H0Z"/>
+<path stroke="#ffcbab" stroke-width="3" opacity=".57" d="M958 626h254m-181 10h104m-139 9h81m22 9h81m-161 14h106m-40 17h79m-146 17h107m-189 21h160m12 21h107"/>
+<path fill="#49395f" d="M0 468l158 70 93 6 90 47 200 39 223 36-764 2zm1920-42-219 88-113 81-302 64-105 25 739 10Z"/>
+<g fill="#312948"><path d="M0 602l225 81 332 55 281 61-838 27zm1920-96-182 100-132 39-161 92-177 49 652 28Z"/>
+<use href="#grove" transform="translate(1520 646) scale(.8)"/><use href="#grove" transform="translate(1610 588) scale(1.1)"/><use href="#grove" transform="translate(1720 532) scale(1.4)"/><use href="#grove" transform="translate(1840 449) scale(1.75)"/></g>
+<g fill="#1f1b36"><path d="M0 702l282 78 152 77 319 55 329 48H0zm1920-32-241 81-151 76-341 87-142 46h875z"/>
+<use href="#grove" transform="translate(0 515) scale(3.1)"/><use href="#grove" transform="translate(300 676) scale(2.3)"/><use href="#grove" transform="translate(520 791) scale(1.5)"/><use href="#grove" transform="translate(1450 762) scale(1.1)"/><use href="#grove" transform="translate(1570 664) scale(1.8)"/><use href="#grove" transform="translate(1750 526) scale(2.7)"/></g>
+</svg>
